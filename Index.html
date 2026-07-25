@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Digital Kaam Saathi 🚀</title>
+
+<meta name="description" content="Digital Kaam Saathi - डिजिटल सेवाओं, शिक्षा, करियर और ऑनलाइन टूल्स की आसान जानकारी।">
+<meta name="keywords" content="Digital Kaam Saathi, Sarkari Yojana, Scholarship, Jobs, Online Tools, Digital Services">
+<meta name="author" content="Krishnapal Singh Chouhan">
+
+<!-- External Libraries -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+:root{
+    --primary:#3b82f6;
+    --primary-dark:#2563eb;
+    --secondary:#10b981;
+    --accent:#f59e0b;
+    --bg:#0f172a;
+    --card:#1e293b;
+    --card-light:#24344d;
+    --border:rgba(255,255,255,.12);
+    --text:#f8fafc;
+    --muted:#94a3b8;
+    --danger:#ef4444;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Plus Jakarta Sans',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:
+    radial-gradient(circle at top left,rgba(59,130,246,.15),transparent 40%),
+    radial-gradient(circle at bottom right,rgba(16,185,129,.12),transparent 40%),
+    var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+button,
+select,
+input{
+    font:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+.top-bar{
+    max-width:1140px;
+    margin:auto;
+    padding:15px 20px;
+    display:flex;
+    justify-content:flex-end;
+}
+
+#languageSelect{
+    background:var(--card);
+    color:white;
+    border:1px solid var(--border);
+    padding:10px 14px;
+    border-radius:12px;
+    outline:none;
+    cursor:pointer;
+}
+
+.hero{
+    text-align:center;
+    padding:35px 20px 55px;
+}
+
+.badge{
+    display:inline-flex;
+    gap:8px;
+    align-items:center;
+    padding:8px 16px;
+    border-radius:30px;
+    color:#60a5fa;
+    background:rgba(59,130,246,.12);
+    border:1px solid rgba(59,130,246,.3);
+    margin-bottom:20px;
+    font-size:.85rem;
+}
+
+.hero h1{
+    font-size:clamp(2rem,6vw,3.3rem);
+    margin-bottom:15px;
+    background:linear-gradient(135deg,#fff,#93c5fd);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    color:var(--muted);
+    max-width:700px;
+    margin:auto;
+    font-size:1.05rem;
+}
+
+.search-box{
+    max-width:650px;
+    margin:30px auto 0;
+    display:flex;
+    gap:10px;
+}
+
+.search-box input{
+    flex:1;
+    min-width:0;
+    padding:16px 18px;
+    border-radius:15px;
+    border:1px solid var(--border);
+    background:rgba(30,41,59,.85);
+    color:white;
+    outline:none;
+}
+
+.search-box input:focus{
+    border-color:var(--primary);
+    box-shadow:0 0 20px rgba(59,130,246,.25);
+}
+
+.search-btn{
+    border:0;
+    padding:15px 22px;
+    border-radius:15px;
+    color:white;
+    background:var(--primary);
+    font-weight:700;
+}
+
+.search-btn:hover{
+    background:var(--primary-dark);
+}
+
+.container{
+    max-width:1140px;
+    margin:auto;
+    padding:0 20px;
+}
+
+.legal-banner{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    padding:16px 20px;
+    margin-bottom:35px;
+    border-radius:16px;
+    color:#fbbf24;
+    background:rgba(245,158,11,.08);
+    border:1px solid rgba(245,158,11,.3);
+}
+
+#searchResult{
+    margin-bottom:35px;
+}
+
+.result-box{
+    background:rgba(30,41,59,.85);
+    border:1px solid var(--border);
+    border-radius:20px;
+    padding:25px;
+}
+
+.result-box h2{
+    color:#60a5fa;
+    margin-bottom:12px;
+}
+
+.result-box p{
+    color:var(--muted);
+    margin-bottom:12px;
+}
+
+.section-title{
+    font-size:1.5rem;
+    margin-bottom:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:rgba(30,41,59,.8);
+    border:1px solid var(--border);
+    border-radius:20px;
+    padding:25px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:rgba(96,165,250,.5);
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+
+.card-icon{
+    width:55px;
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:16px;
+    color:#60a5fa;
+    background:rgba(59,130,246,.15);
+    font-size:1.4rem;
+    margin-bottom:18px;
+}
+
+.card h3{
+    margin-bottom:8px;
+}
+
+.card p{
+    color:var(--muted);
+    font-size:.9rem;
+}
+
+.card-action{
+    margin-top:18px;
+    width:100%;
+    padding:11px;
+    border:1px solid rgba(59,130,246,.3);
+    background:rgba(59,130,246,.12);
+    color:#60a5fa;
+    border-radius:10px;
+}
+
+.card-action:hover{
+    background:var(--primary);
+    color:white;
+}
+
+.btn-group{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:18px;
+}
+
+.action-btn{
+    padding:10px 15px;
+    border-radius:10px;
+    border:0;
+    background:var(--primary);
+    color:white;
+}
+
+.action-btn.secondary{
+    background:var(--secondary);
+}
+
+.action-btn.dark{
+    background:#475569;
+}
+
+.tool-box{
+    margin-top:20px;
+    padding:20px;
+    border-radius:15px;
+    background:rgba(15,23,42,.7);
+    border:1px solid var(--border);
+}
+
+.tool-input{
+    width:100%;
+    padding:12px;
+    margin:7px 0;
+    border-radius:10px;
+    border:1px solid var(--border);
+    background:#0f172a;
+    color:white;
+    outline:none;
+}
+
+.tool-result{
+    margin-top:12px;
+    color:#60a5fa;
+    font-weight:700;
+}
+
+.info-list{
+    padding-left:20px;
+    color:var(--muted);
+}
+
+.info-list li{
+    margin:8px 0;
+}
+
+footer{
+    margin-top:70px;
+    padding:50px 20px 25px;
+    background:rgba(15,23,42,.95);
+    border-top:1px solid var(--border);
+}
+
+.footer-grid{
+    max-width:1140px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:35px;
+}
+
+.footer-col h4{
+    margin-bottom:15px;
+}
+
+.footer-col p,
+.footer-col a{
+    display:block;
+    color:var(--muted);
+    text-decoration:none;
+    margin-bottom:10px;
+}
+
+.footer-col a:hover{
+    color:white;
+}
+
+.footer-bottom{
+    max-width:1140px;
+    margin:35px auto 0;
+    padding-top:20px;
+    border-top:1px solid var(--border);
+    text-align:center;
+    color:#64748b;
+    font-size:.85rem;
+}
+
+.whatsapp-float{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:58px;
+    height:58px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    background:#25d366;
+    color:white;
+    text-decoration:none;
+    font-size:1.6rem;
+    box-shadow:0 10px 25px rgba(37,211,102,.4);
+    z-index:1000;
+}
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:2000;
+    padding:20px;
+    align-items:center;
+    justify-content:center;
+    background:rgba(0,0,0,.75);
+    backdrop-filter:blur(8px);
+}
+
+.modal-card{
+    width:100%;
+    max-width:520px;
+    max-height:85vh;
+    overflow:auto;
+    padding:30px;
+    border-radius:20px;
+    background:#1e293b;
+    border:1px solid var(--border);
+}
+
+.modal-card h2{
+    margin-bottom:15px;
+}
+
+.modal-card p{
+    color:var(--muted);
+    line-height:1.7;
+    margin-bottom:15px;
+}
+
+.close-btn{
+    width:100%;
+    padding:12px;
+    border:0;
+    border-radius:10px;
+    background:var(--primary);
+    color:white;
+    font-weight:700;
+}
+
+@media(max-width:600px){
+
+    .search-box{
+        flex-direction:column;
+    }
+
+    .search-btn{
+        width:100%;
+    }
+
+    .legal-banner{
+        font-size:.85rem;
+    }
+
+    .card{
+        padding:22px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LANGUAGE -->
+<div class="top-bar">
+<select id="languageSelect">
+
+<option value="hi">🇮🇳 हिंदी</option>
+<option value="en">🇬🇧 English</option>
+<option value="as">অসমীয়া</option>
+<option value="bn">বাংলা</option>
+<option value="brx">बर'</option>
+<option value="doi">डोगरी</option>
+<option value="gu">ગુજરાતી</option>
+<option value="kn">ಕನ್ನಡ</option>
+<option value="ks">कॉशुर</option>
+<option value="gom">कोंकणी</option>
+<option value="mai">मैथिली</option>
+<option value="ml">മലയാളം</option>
+<option value="mni">ꯃꯩꯇꯩꯂꯣꯟ</option>
+<option value="mr">मराठी</option>
+<option value="ne">नेपाली</option>
+<option value="or">ଓଡ଼ିଆ</option>
+<option value="pa">ਪੰਜਾਬੀ</option>
+<option value="sa">संस्कृतम्</option>
+<option value="sat">ᱥᱟᱱᱛᱟᱲᱤ</option>
+<option value="sd">سنڌي</option>
+<option value="ta">தமிழ்</option>
+<option value="te">తెలుగు</option>
+<option value="ur">اردو</option>
+
+</select>
+</div>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+<div class="badge">
+<i class="fa-solid fa-shield-halved"></i>
+<span data-i18n="badge">निजी सूचना और सहायता पोर्टल</span>
+</div>
+
+<h1 id="title">डिजिटल काम साथी 🚀</h1>
+
+<p id="description">
+आपके हर डिजिटल काम के लिए आसान जानकारी और मार्गदर्शन।
+</p>
+
+<div class="search-box">
+
+<input
+id="searchInput"
+type="text"
+data-i18n-placeholder="searchPlaceholder"
+placeholder="आपको किस डिजिटल काम में मदद चाहिए?"
+>
+
+<button
+id="searchButton"
+class="search-btn">
+खोजें 🔎
+</button>
+
+</div>
+
+</header>
+
+
+<div class="container">
+
+<!-- DISCLAIMER -->
+
+<div class="legal-banner">
+
+<i class="fa-solid fa-circle-info"></i>
+
+<div>
+<strong data-i18n="noticeTitle">महत्वपूर्ण सूचना:</strong>
+<span data-i18n="noticeText">
+Digital Kaam Saathi एक निजी सूचना और सहायता पोर्टल है।
+यह किसी सरकारी संस्था या मंत्रालय से आधिकारिक रूप से संबद्ध नहीं है।
+</span>
+</div>
+
+</div>
+
+
+<!-- SEARCH RESULT -->
+
+<div id="searchResult"></div>
+
+
+<!-- CATEGORIES -->
+
+<h2 class="section-title" id="helpTitle">
+आपको किस काम में मदद चाहिए?
+</h2>
+
+<div class="grid">
+
+
+<!-- GOVERNMENT -->
+
+<div class="card">
+
+<div class="card-icon">
+<i class="fa-solid fa-building-columns"></i>
+</div>
+
+<h3 data-i18n="govTitle">
+🏛️ सरकारी सेवाएँ
+</h3>
+
+<p data-i18n="govDesc">
+सरकारी योजनाएँ, राशन कार्ड, वोटर ID और डिजिटल सेवाओं की जानकारी।
+</p>
+
+<button
+class="card-action"
+onclick="showCategory('government')"
+data-i18n="viewDetails">
+जानकारी देखें
+</button>
+
+</div>
+
+
+<!-- EDUCATION -->
+
+<div class="card">
+
+<div class="card-icon">
+<i class="fa-solid fa-graduation-cap"></i>
+</div>
+
+<h3 data-i18n="eduTitle">
+🎓 शिक्षा और छात्रवृत्ति
+</h3>
+
+<p data-i18n="eduDesc">
+छात्रवृत्ति, शिक्षा पोर्टल और आवेदन प्रक्रिया की जानकारी।
+</p>
+
+<button
+class="card-action"
+onclick="showCategory('education')"
+data-i18n="viewDetails">
+जानकारी देखें
+</button>
+
+</div>
+
+
+<!-- JOBS -->
+
+<div class="card">
+
+<div class="card-icon">
+<i class="fa-solid fa-briefcase"></i>
+</div>
+
+<h3 data-i18n="jobsTitle">
+💼 नौकरी और करियर
+</h3>
+
+<p data-i18n="jobsDesc">
+सरकारी और निजी नौकरी पोर्टल तथा करियर संबंधी जानकारी।
+</p>
+
+<button
+class="card-action"
+onclick="showCategory('jobs')"
+data-i18n="viewDetails">
+जानकारी देखें
+</button>
+
+</div>
+
+
+<!-- DOCUMENTS -->
+
+<div class="card">
+
+<div class="card-icon">
+<i class="fa-solid fa-file-lines"></i>
+</div>
+
+<h3 data-i18n="docsTitle">
+📄 दस्तावेज़ और फॉर्म
+</h3>
+
+<p data-i18n="docsDesc">
+आधार, PAN, प्रमाण पत्र और ऑनलाइन फॉर्म से संबंधित जानकारी।
+</p>
+
+<button
+class="card-action"
+onclick="showCategory('documents')"
+data-i18n="viewDetails">
+जानकारी देखें
+</button>
+
+</div>
+
+
+<!-- TOOLS -->
+
+<div class="card">
+
+<div class="card-icon">
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+</div>
+
+<h3 data-i18n="toolsTitle">
+🧑‍💻 ऑनलाइन टूल्स
+</h3>
+
+<p data-i18n="toolsDesc">
+कैलकुलेटर, PDF, इमेज और भविष्य में आने वाले उपयोगी डिजिटल टूल्स।
+</p>
+
+<button
+class="card-action"
+onclick="showCategory('tools')"
+data-i18n="viewDetails">
+जानकारी देखें
+</button>
+
+</div>
+
+
+<!-- NEARBY -->
+
+<div class="card">
+
+<div class="card-icon">
+<i class="fa-solid fa-location-dot"></i>
+</div>
+
+<h3 data-i18n="nearbyTitle">
+📍 आस-पास की मदद
+</h3>
+
+<p data-i18n="nearbyDesc">
+CSC सेंटर, साइबर कैफे और सरकारी कार्यालय खोजने में सहायता।
+</p>
+
+<button
+class="card-action"
+onclick="showCategory('nearby')"
+data-i18n="viewDetails">
+जानकारी देखें
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- WHATSAPP -->
+
+<a
+class="whatsapp-float"
+target="_blank"
+aria-label="WhatsApp Share"
+href="https://api.whatsapp.com/send?text=Digital%20Kaam%20Saathi%20-%20https%3A%2F%2Fkrishnapalsinghchouhan.github.io%2Fdigitalkaamsaathi%2F">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+<!-- MODAL -->
+
+<div id="infoModal" class="modal">
+
+<div class="modal-card">
+
+<h2 id="modalTitle"></h2>
+
+<div id="modalContent"></div>
+
+<button
+class="close-btn"
+onclick="closeModal()"
+data-i18n="close">
+बंद करें
+</button>
+
+</div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid">
+
+
+<div class="footer-col">
+
+<h4>Digital Kaam Saathi</h4>
+
+<p data-i18n="footerAbout">
+आम नागरिकों और विद्यार्थियों के लिए डिजिटल सेवाओं,
+शिक्षा, करियर और ऑनलाइन टूल्स की आसान जानकारी।
+</p>
+
+<p>
+<strong>Owner:</strong>
+Krishnapal Singh Chouhan
+</p>
+
+<p>
+<strong>Location:</strong>
+Ujjain, Madhya Pradesh, India
+</p>
+
+</div>
+
+
+<div class="footer-col">
+
+<h4 data-i18n="website">
+Website
+</h4>
+
+<a href="javascript:void(0)" onclick="openAbout()">
+About Us
+</a>
+
+<a href="javascript:void(0)" onclick="openPrivacy()">
+Privacy Policy
+</a>
+
+<a href="javascript:void(0)" onclick="openDisclaimer()">
+Disclaimer
+</a>
+
+<a href="mailto:ksinghchauhan473@gmail.com">
+Contact Us
+</a>
+
+</div>
+
+
+<div class="footer-col">
+
+<h4 data-i18n="techInfo">
+Technical Information
+</h4>
+
+<p>Hosted on GitHub Pages</p>
+
+<p>HTTPS Enabled</p>
+
+<p>Static + Future Ready Architecture</p>
+
+<p>Mobile Responsive</p>
+
+</div>
+
+
+<div class="footer-col">
+
+<h4 data-i18n="contact">
+Contact
+</h4>
+
+<p>
+<i class="fa-solid fa-envelope"></i>
+ksinghchauhan473@gmail.com
+</p>
+
+<p>
+<i class="fa-solid fa-phone"></i>
++91 9424412169
+</p>
+
+</div>
+
+</div>
+
+
+<div class="footer-bottom">
+
+© 2026 <strong>Digital Kaam Saathi</strong>.
+Developed with ❤️ by
+<strong>Krishnapal Singh Chouhan</strong>.
+
+</div>
+
+</footer>
+
+
+<script>
+
+/* =====================================================
+   DIGITAL KAAM SAATHI
+   STATIC + FUTURE READY JAVASCRIPT
+===================================================== */
+
+
+/* LANGUAGE SYSTEM */
+
+const translations = {
+
+hi:{
+badge:"निजी सूचना और सहायता पोर्टल",
+title:"डिजिटल काम साथी 🚀",
+description:"आपके हर डिजिटल काम के लिए आसान जानकारी और मार्गदर्शन।",
+searchPlaceholder:"आपको किस डिजिटल काम में मदद चाहिए?",
+searchButton:"खोजें 🔎",
+noticeTitle:"महत्वपूर्ण सूचना:",
+noticeText:"Digital Kaam Saathi एक निजी सूचना और सहायता पोर्टल है। यह किसी सरकारी संस्था या मंत्रालय से आधिकारिक रूप से संबद्ध नहीं है।",
+helpTitle:"आपको किस काम में मदद चाहिए?",
+govTitle:"🏛️ सरकारी सेवाएँ",
+govDesc:"सरकारी योजनाएँ, राशन कार्ड, वोटर ID और डिजिटल सेवाओं की जानकारी।",
+eduTitle:"🎓 शिक्षा और छात्रवृत्ति",
+eduDesc:"छात्रवृत्ति, शिक्षा पोर्टल और आवेदन प्रक्रिया की जानकारी।",
+jobsTitle:"💼 नौकरी और करियर",
+jobsDesc:"सरकारी और निजी नौकरी पोर्टल तथा करियर संबंधी जानकारी।",
+docsTitle:"📄 दस्तावेज़ और फॉर्म",
+docsDesc:"आधार, PAN, प्रमाण पत्र और ऑनलाइन फॉर्म से संबंधित जानकारी।",
+toolsTitle:"🧑‍💻 ऑनलाइन टूल्स",
+toolsDesc:"कैलकुलेटर, PDF, इमेज और भविष्य में आने वाले उपयोगी डिजिटल टूल्स।",
+nearbyTitle:"📍 आस-पास की मदद",
+nearbyDesc:"CSC सेंटर, साइबर कैफे और सरकारी कार्यालय खोजने में सहायता।",
+viewDetails:"जानकारी देखें",
+close:"बंद करें",
+website:"Website",
+techInfo:"Technical Information",
+contact:"Contact",
+footerAbout:"आम नागरिकों और विद्यार्थियों के लिए डिजिटल सेवाओं, शिक्षा, करियर और ऑनलाइन टूल्स की आसान जानकारी।"
+},
+
+en:{
+badge:"Private Information & Assistance Portal",
+title:"Digital Kaam Saathi 🚀",
+description:"Easy information and guidance for your digital needs.",
+searchPlaceholder:"What digital help do you need?",
+searchButton:"Search 🔎",
+noticeTitle:"Important Notice:",
+noticeText:"Digital Kaam Saathi is a private information and assistance portal. It is not officially affiliated with any government organization or ministry.",
+helpTitle:"What do you need help with?",
+govTitle:"🏛️ Government Services",
+govDesc:"Information about government schemes, ration cards, voter ID and digital services.",
+eduTitle:"🎓 Education & Scholarships",
+eduDesc:"Scholarships, education portals and application guidance.",
+jobsTitle:"💼 Jobs & Career",
+jobsDesc:"Government and private job portals and career information.",
+docsTitle:"📄 Documents & Forms",
+docsDesc:"Information about Aadhaar, PAN, certificates and online forms.",
+toolsTitle:"🧑‍💻 Online Tools",
+toolsDesc:"Calculator, PDF, image and useful digital tools planned for the future.",
+nearbyTitle:"📍 Nearby Help",
+nearbyDesc:"Help finding CSC centres, cyber cafes and government offices.",
+viewDetails:"View Details",
+close:"Close",
+website:"Website",
+techInfo:"Technical Information",
+contact:"Contact",
+footerAbout:"Easy information about digital services, education, career and online tools for citizens and students."
+},
+
+pa:{
+badge:"ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਅਤੇ ਸਹਾਇਤਾ ਪੋਰਟਲ",
+title:"ਡਿਜੀਟਲ ਕੰਮ ਸਾਥੀ 🚀",
+description:"ਤੁਹਾਡੇ ਹਰ ਡਿਜੀਟਲ ਕੰਮ ਲਈ ਆਸਾਨ ਜਾਣਕਾਰੀ ਅਤੇ ਮਦਦ।",
+searchPlaceholder:"ਤੁਹਾਨੂੰ ਕਿਸ ਡਿਜੀਟਲ ਕੰਮ ਵਿੱਚ ਮਦਦ ਚਾਹੀਦੀ ਹੈ?",
+searchButton:"ਖੋਜੋ 🔎",
+noticeTitle:"ਮਹੱਤਵਪੂਰਨ ਸੂਚਨਾ:",
+noticeText:"Digital Kaam Saathi ਇੱਕ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਅਤੇ ਸਹਾਇਤਾ ਪੋਰਟਲ ਹੈ। ਇਹ ਕਿਸੇ ਸਰਕਾਰੀ ਸੰਸਥਾ ਜਾਂ ਮੰਤਰਾਲੇ ਨਾਲ ਅਧਿਕਾਰਤ ਤੌਰ 'ਤੇ ਜੁੜਿਆ ਨਹੀਂ ਹੈ।",
+helpTitle:"ਤੁਹਾਨੂੰ ਕਿਸ ਕੰਮ ਵਿੱਚ ਮਦਦ ਚਾਹੀਦੀ ਹੈ?",
+govTitle:"🏛️ ਸਰਕਾਰੀ ਸੇਵਾਵਾਂ",
+govDesc:"ਸਰਕਾਰੀ ਯੋਜਨਾਵਾਂ, ਰਾਸ਼ਨ ਕਾਰਡ, ਵੋਟਰ ID ਅਤੇ ਡਿਜੀਟਲ ਸੇਵਾਵਾਂ ਦੀ ਜਾਣਕਾਰੀ।",
+eduTitle:"🎓 ਸਿੱਖਿਆ ਅਤੇ ਸਕਾਲਰਸ਼ਿਪ",
+eduDesc:"ਸਕਾਲਰਸ਼ਿਪ, ਸਿੱਖਿਆ ਪੋਰਟਲ ਅਤੇ ਅਰਜ਼ੀ ਪ੍ਰਕਿਰਿਆ।",
+jobsTitle:"💼 ਨੌਕਰੀ ਅਤੇ ਕਰੀਅਰ",
+jobsDesc:"ਸਰਕਾਰੀ ਅਤੇ ਨਿੱਜੀ ਨੌਕਰੀ ਪੋਰਟਲ ਅਤੇ ਕਰੀਅਰ ਜਾਣਕਾਰੀ।",
+docsTitle:"📄 ਦਸਤਾਵੇਜ਼ ਅਤੇ ਫਾਰਮ",
+docsDesc:"ਆਧਾਰ, PAN, ਸਰਟੀਫਿਕੇਟ ਅਤੇ ਆਨਲਾਈਨ ਫਾਰਮ ਦੀ ਜਾਣਕਾਰੀ।",
+toolsTitle:"🧑‍💻 ਆਨਲਾਈਨ ਟੂਲ",
+toolsDesc:"ਕੈਲਕੁਲੇਟਰ, PDF, ਇਮੇਜ ਅਤੇ ਭਵਿੱਖ ਦੇ ਡਿਜੀਟਲ ਟੂਲ।",
+nearbyTitle:"📍 ਨੇੜੇ ਦੀ ਮਦਦ",
+nearbyDesc:"CSC ਸੈਂਟਰ, ਸਾਈਬਰ ਕੈਫੇ ਅਤੇ ਸਰਕਾਰੀ ਦਫ਼ਤਰ ਲੱਭਣ ਵਿੱਚ ਮਦਦ।",
+viewDetails:"ਜਾਣਕਾਰੀ ਵੇਖੋ",
+close:"ਬੰਦ ਕਰੋ",
+website:"ਵੈੱਬਸਾਈਟ",
+techInfo:"ਤਕਨੀਕੀ ਜਾਣਕਾਰੀ",
+contact:"ਸੰਪਰਕ",
+footerAbout:"ਨਾਗਰਿਕਾਂ ਅਤੇ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਡਿਜੀਟਲ ਸੇਵਾਵਾਂ, ਸਿੱਖਿਆ, ਕਰੀਅਰ ਅਤੇ ਆਨਲਾਈਨ ਟੂਲਾਂ ਦੀ ਆਸਾਨ ਜਾਣਕਾਰੀ।"
+},
+
+or:{
+badge:"ବ୍ୟକ୍ତିଗତ ସୂଚନା ଏବଂ ସହାୟତା ପୋର୍ଟାଲ",
+title:"ଡିଜିଟାଲ କାମ ସାଥୀ 🚀",
+description:"ଆପଣଙ୍କ ପ୍ରତ୍ୟେକ ଡିଜିଟାଲ କାମ ପାଇଁ ସହଜ ସୂଚନା ଏବଂ ମାର୍ଗଦର୍ଶନ।",
+searchPlaceholder:"ଆପଣଙ୍କୁ କେଉଁ ଡିଜିଟାଲ ସାହାଯ୍ୟ ଦରକାର?",
+searchButton:"ଖୋଜନ୍ତୁ 🔎",
+noticeTitle:"ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସୂଚନା:",
+noticeText:"Digital Kaam Saathi ଏକ ବ୍ୟକ୍ତିଗତ ସୂଚନା ଏବଂ ସହାୟତା ପୋର୍ଟାଲ। ଏହା କୌଣସି ସରକାରୀ ସଂସ୍ଥା କିମ୍ବା ମନ୍ତ୍ରଣାଳୟ ସହିତ ଅଧିକୃତ ଭାବରେ ସଂପୃକ୍ତ ନୁହେଁ।",
+helpTitle:"ଆପଣଙ୍କୁ କେଉଁ କାମରେ ସାହାଯ୍ୟ ଦରକାର?",
+govTitle:"🏛️ ସରକାରୀ ସେବା",
+govDesc:"ସରକାରୀ ଯୋଜନା, ରାସନ କାର୍ଡ, ଭୋଟର ID ଏବଂ ଡିଜିଟାଲ ସେବା ବିଷୟରେ ସୂଚନା।",
+eduTitle:"🎓 ଶିକ୍ଷା ଏବଂ ଛାତ୍ରବୃତ୍ତି",
+eduDesc:"ଛାତ୍ରବୃତ୍ତି, ଶିକ୍ଷା ପୋର୍ଟାଲ ଏବଂ ଆବେଦନ ପ୍ରକ୍ରିୟା।",
+jobsTitle:"💼 ଚାକିରି ଏବଂ କ୍ୟାରିୟର",
+jobsDesc:"ସରକାରୀ ଏବଂ ବେସରକାରୀ ଚାକିରି ପୋର୍ଟାଲ ଏବଂ କ୍ୟାରିୟର ସୂଚନା।",
+docsTitle:"📄 ଡକ୍ୟୁମେଣ୍ଟ ଏବଂ ଫର୍ମ",
+docsDesc:"ଆଧାର, PAN, ପ୍ରମାଣପତ୍ର ଏବଂ ଅନଲାଇନ ଫର୍ମ ସମ୍ବନ୍ଧୀୟ ସୂଚନା।",
+toolsTitle:"🧑‍💻 ଅନଲାଇନ ଟୁଲ୍",
+toolsDesc:"କ୍ୟାଲକୁଲେଟର, PDF, ଇମେଜ ଏବଂ ଭବିଷ୍ୟତର ଡିଜିଟାଲ ଟୁଲ୍।",
+nearbyTitle:"📍 ନିକଟସ୍ଥ ସାହାଯ୍ୟ",
+nearbyDesc:"CSC କେନ୍ଦ୍ର, ସାଇବର କାଫେ ଏବଂ ସରକାରୀ କାର୍ଯ୍ୟାଳୟ ଖୋଜିବାରେ ସାହାଯ୍ୟ।",
+viewDetails:"ସୂଚନା ଦେଖନ୍ତୁ",
+close:"ବନ୍ଦ କରନ୍ତୁ",
+website:"ୱେବସାଇଟ",
+techInfo:"ବୈଷୟିକ ସୂଚନା",
+contact:"ଯୋଗାଯୋଗ",
+footerAbout:"ନାଗରିକ ଏବଂ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ଡିଜିଟାଲ ସେବା, ଶିକ୍ଷା, କ୍ୟାରିୟର ଏବଂ ଅନଲାଇନ ଟୁଲ୍ ବିଷୟରେ ସହଜ ସୂଚନା।"
+}
+
+};
+
+
+/* OTHER 19 LANGUAGES
+   Use English fallback until full translation is added.
+*/
+
+const languageCodes=[
+"as","bn","brx","doi","gu","kn","ks","gom",
+"mai","ml","mni","mr","ne","sa","sat","sd",
+"ta","te","ur"
+];
+
+languageCodes.forEach(code=>{
+    if(!translations[code]){
+        translations[code]=translations.en;
+    }
+});
+
+
+/* CHANGE LANGUAGE */
+
+function changeLanguage(lang){
+
+    const data=translations[lang] || translations.en;
+
+    document.documentElement.lang=lang;
+
+    document.querySelectorAll("[data-i18n]").forEach(el=>{
+
+        const key=el.getAttribute("data-i18n");
+
+        if(data[key]){
+            el.textContent=data[key];
+        }
+
+    });
+
+    document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{
+
+        const key=el.getAttribute("data-i18n-placeholder");
+
+        if(data[key]){
+            el.placeholder=data[key];
+        }
+
+    });
+
+    document.getElementById("title").textContent=data.title;
+    document.getElementById("description").textContent=data.description;
+    document.getElementById("searchButton").textContent=data.searchButton;
+
+    localStorage.setItem("dksLanguage",lang);
+
+    document.getElementById("searchResult").innerHTML="";
+
+}
+
+
+/* LANGUAGE EVENT */
+
+document
+.getElementById("languageSelect")
+.addEventListener("change",function(){
+
+    changeLanguage(this.value);
+
+});
+
+
+/* LOAD SAVED LANGUAGE */
+
+const savedLanguage=
+localStorage.getItem("dksLanguage") || "hi";
+
+document.getElementById("languageSelect").value=savedLanguage;
+
+changeLanguage(savedLanguage);
+
+
+/* CATEGORY SYSTEM */
+
+function showCategory(category){
+
+    let title="";
+    let content="";
+
+    if(category==="government"){
+
+        title="🏛️ सरकारी सेवाएँ";
+
+        content=`
+        <p>सरकारी योजनाओं और सेवाओं की जानकारी प्राप्त करने के लिए संबंधित आधिकारिक पोर्टल का उपयोग करें।</p>
+
+        <ul class="info-list">
+        <li>सरकारी योजनाओं की जानकारी</li>
+        <li>राशन कार्ड संबंधी जानकारी</li>
+        <li>वोटर ID संबंधी जानकारी</li>
+        <li>अन्य डिजिटल सरकारी सेवाएँ</li>
+        </ul>
+
+        <div class="btn-group">
+        <button class="action-btn"
+        onclick="openGovPortal()">
+        आधिकारिक सरकारी पोर्टल
+        </button>
+        </div>
+        `;
+
+    }
+
+    else if(category==="education"){
+
+        title="🎓 शिक्षा और छात्रवृत्ति";
+
+        content=`
+        <p>छात्रवृत्ति और शिक्षा से संबंधित जानकारी के लिए आधिकारिक पोर्टल देखें।</p>
+
+        <ul class="info-list">
+        <li>छात्रवृत्ति की जानकारी</li>
+        <li>आवेदन प्रक्रिया</li>
+        <li>आवश्यक दस्तावेज़</li>
+        <li>आवेदन की स्थिति</li>
+        </ul>
+
+        <div class="btn-group">
+        <button class="action-btn"
+        onclick="window.open('https://scholarships.gov.in','_blank')">
+        National Scholarship Portal
+        </button>
+        </div>
+        `;
+
+    }
+
+    else if(category==="jobs"){
+
+        title="💼 नौकरी और करियर";
+
+        content=`
+        <p>नौकरी खोजने से पहले हमेशा official recruitment notification और website verify करें।</p>
+
+        <ul class="info-list">
+        <li>सरकारी नौकरी</li>
+        <li>प्राइवेट नौकरी</li>
+        <li>करियर जानकारी</li>
+        <li>स्किल डेवलपमेंट</li>
+        </ul>
+
+        <div class="btn-group">
+        <button class="action-btn"
+        onclick="window.open('https://www.ncs.gov.in','_blank')">
+        National Career Service
+        </button>
+        </div>
+        `;
+
+    }
+
+    else if(category==="documents"){
+
+        title="📄 दस्तावेज़ और फॉर्म";
+
+        content=`
+        <p>दस्तावेज़ से संबंधित आवेदन केवल official websites या authorized centres से करें।</p>
+
+        <ul class="info-list">
+        <li>आधार संबंधी सेवाएँ</li>
+        <li>PAN कार्ड</li>
+        <li>आय प्रमाण पत्र</li>
+        <li>जाति प्रमाण पत्र</li>
+        <li>अन्य सरकारी प्रमाण पत्र</li>
+        </ul>
+        `;
+
+    }
+
+    else if(category==="tools"){
+
+        title="🧑‍💻 ऑनलाइन टूल्स";
+
+        content=`
+
+        <p>नीचे कुछ basic tools अभी इसी website पर काम करते हैं।</p>
+
+        <div class="tool-box">
+
+        <h3>🧮 Calculator</h3>
+
+        <input
+        class="tool-input"
+        id="calcInput"
+        placeholder="उदाहरण: 25+50*2">
+
+        <button
+        class="action-btn"
+        onclick="calculate()">
+        Calculate
+        </button>
+
+        <div
+        id="calcResult"
+        class="tool-result">
+        </div>
+
+        </div>
+
+
+        <div class="tool-box">
+
+        <h3>🎂 Age Calculator</h3>
+
+        <input
+        class="tool-input"
+        type="date"
+        id="birthDate">
+
+        <button
+        class="action-btn"
+        onclick="calculateAge()">
+        Calculate Age
+        </button>
+
+        <div
+        id="ageResult"
+        class="tool-result">
+        </div>
+
+        </div>
+
+        <div class="tool-box">
+
+        <p>
+        PDF Maker, Image Compressor, Resume Maker और अन्य advanced tools को future updates में जोड़ा जाएगा।
+        </p>
+
+        </div>
+
+        `;
+
+    }
+
+    else if(category==="nearby"){
+
+        title="📍 आस-पास की मदद";
+
+        content=`
+
+        <p>
+        अपने आसपास CSC Centre, Cyber Cafe या Government Office खोजने के लिए Google Maps का उपयोग करें।
+        </p>
+
+        <div class="btn-group">
+
+        <button
+        class="action-btn"
+        onclick="searchNearby('CSC Centre')">
+        CSC Centre
+        </button>
+
+        <button
+        class="action-btn"
+        onclick="searchNearby('Cyber Cafe')">
+        Cyber Cafe
+        </button>
+
+        <button
+        class="action-btn"
+        onclick="searchNearby('Government Office')">
+        Government Office
+        </button>
+
+        </div>
+
+        `;
+
+    }
+
+    document.getElementById("modalTitle").textContent=title;
+
+    document.getElementById("modalContent").innerHTML=content;
+
+    document.getElementById("infoModal").style.display="flex";
+
+}
+
+
+/* MODAL */
+
+function closeModal(){
+
+    document.getElementById("infoModal").style.display="none";
+
+}
+
+
+/* SEARCH */
+
+const searchData=[
+
+{
+keywords:["scholarship","स्कॉलरशिप","छात्रवृत्ति","scholar"],
+title:"🎓 छात्रवृत्ति जानकारी",
+text:"छात्रवृत्ति के लिए eligibility, documents और application process की जानकारी प्राप्त करें।",
+url:"https://scholarships.gov.in"
+},
+
+{
+keywords:["job","नौकरी","career","करियर","employment"],
+title:"💼 नौकरी और करियर",
+text:"सरकारी और प्राइवेट नौकरी की जानकारी के लिए official portals देखें।",
+url:"https://www.ncs.gov.in"
+},
+
+{
+keywords:["aadhaar","आधार","aadhar"],
+title:"📄 Aadhaar जानकारी",
+text:"Aadhaar से संबंधित सेवाओं के लिए UIDAI की official website का उपयोग करें।",
+url:"https://uidai.gov.in"
+},
+
+{
+keywords:["pan","पैन"],
+title:"📄 PAN Card जानकारी",
+text:"PAN Card से संबंधित सेवाओं के लिए Income Tax Department की official website देखें।",
+url:"https://www.incometax.gov.in"
+},
+
+{
+keywords:["government","सरकार","योजना","scheme","sarkari"],
+title:"🏛️ सरकारी सेवाएँ",
+text:"सरकारी योजनाओं और सेवाओं की जानकारी के लिए official government portals देखें।",
+url:"https://www.india.gov.in"
+},
+
+{
+keywords:["calculator","कैलकुलेटर"],
+title:"🧮 Calculator",
+text:"Online Tools section खोलकर calculator का उपयोग करें।",
+url:""
+}
+
+];
+
+
+function performSearch(){
+
+    const query=
+    document.getElementById("searchInput")
+    .value
+    .toLowerCase()
+    .trim();
+
+    const result=
+    document.getElementById("searchResult");
+
+    if(!query){
+
+        result.innerHTML=`
+        <div class="result-box">
+        <h2>🔎 Search</h2>
+        <p>कृपया कोई digital काम या विषय लिखें।</p>
+        </div>
+        `;
+
+        return;
+
+    }
+
+    const found=
+    searchData.find(item=>
+    item.keywords.some(keyword=>
+    query.includes(keyword)
+    ));
+
+    if(found){
+
+        result.innerHTML=`
+
+        <div class="result-box">
+
+        <h2>${found.title}</h2>
+
+        <p>${found.text}</p>
+
+        <div class="btn-group">
+
+        ${
+        found.url
+        ?
+        `<button
+        class="action-btn secondary"
+        onclick="window.open('${found.url}','_blank')">
+        Official Website
+        </button>`
+        :
+        ""
+        }
+
+        <button
+        class="action-btn dark"
+        onclick="document.getElementById('searchResult').innerHTML=''">
+        Close
+        </button>
+
+        </div>
+
+        </div>
+
+        `;
+
+    }
+
+    else{
+
+        result.innerHTML=`
+
+        <div class="result-box">
+
+        <h2>🔎 जानकारी नहीं मिली</h2>
+
+        <p>
+        इस समय इस query के लिए predefined जानकारी उपलब्ध नहीं है।
+        आप Government Services, Education, Jobs, Documents, Online Tools या Nearby Help section देख सकते हैं।
+        </p>
+
+        </div>
+
+        `;
+
+    }
+
+}
+
+
+document
+.getElementById("searchButton")
+.addEventListener("click",performSearch);
+
+
+document
+.getElementById("searchInput")
+.addEventListener("keydown",function(event){
+
+    if(event.key==="Enter"){
+
+        performSearch();
+
+    }
+
+});
+
+
+/* CALCULATOR */
+
+function calculate(){
+
+    const input=
+    document.getElementById("calcInput").value;
+
+    const output=
+    document.getElementById("calcResult");
+
+    try{
+
+        if(!/^[0-9+\-*/().%\s]+$/.test(input)){
+
+            throw new Error();
+
+        }
+
+        const result=
+        Function('"use strict";return ('+input+')')();
+
+        output.textContent=
+        "Result: "+result;
+
+    }
+
+    catch{
+
+        output.textContent=
+        "Invalid calculation";
+
+    }
+
+}
+
+
+/* AGE CALCULATOR */
+
+function calculateAge(){
+
+    const birth=
+    document.getElementById("birthDate").value;
+
+    const output=
+    document.getElementById("ageResult");
+
+    if(!birth){
+
+        output.textContent=
+        "Please select your birth date.";
+
+        return;
+
+    }
+
+    const birthDate=
+    new Date(birth);
+
+    const today=
+    new Date();
+
+    let age=
+    today.getFullYear()-
+    birthDate.getFullYear();
+
+    const month=
+    today.getMonth()-
+    birthDate.getMonth();
+
+    if(
+    month<0 ||
+    (month===0 &&
+    today.getDate()<birthDate.getDate())
+    ){
+
+        age--;
+
+    }
+
+    output.textContent=
+    "Your age: "+age+" years";
+
+}
+
+
+/* NEARBY SEARCH */
+
+function searchNearby(place){
+
+    const url=
+    "https://www.google.com/maps/search/"
+    +
+    encodeURIComponent(place);
+
+    window.open(url,"_blank");
+
+}
+
+
+/* OFFICIAL GOVERNMENT PORTAL */
+
+function openGovPortal(){
+
+    window.open(
+    "https://www.india.gov.in",
+    "_blank"
+    );
+
+}
+
+
+/* ABOUT */
+
+function openAbout(){
+
+    document.getElementById("modalTitle")
+    .textContent=
+    "About Digital Kaam Saathi";
+
+    document.getElementById("modalContent")
+    .innerHTML=`
+
+    <p>
+    Digital Kaam Saathi एक private information and assistance portal है।
+    इसका उद्देश्य नागरिकों और विद्यार्थियों को digital services,
+    education, career और online tools की जानकारी आसान तरीके से उपलब्ध कराना है।
+    </p>
+
+    <p>
+    यह किसी सरकारी संस्था या मंत्रालय का official portal नहीं है।
+    किसी भी सरकारी सेवा या योजना के लिए official government website को ही प्राथमिकता दें।
+    </p>
+
+    <p>
+    यह website अभी Static + Future Ready foundation पर आधारित है।
+    भविष्य में database, AI search, live updates, state-wise services,
+    advanced online tools, PWA और mobile app जैसी सुविधाएँ जोड़ी जा सकती हैं।
+    </p>
+
+    `;
+
+    document.getElementById("infoModal")
+    .style.display="flex";
+
+}
+
+
+/* PRIVACY */
+
+function openPrivacy(){
+
+    document.getElementById("modalTitle")
+    .textContent=
+    "Privacy Policy";
+
+    document.getElementById("modalContent")
+    .innerHTML=`
+
+    <p>
+    Digital Kaam Saathi आपकी privacy का सम्मान करता है।
+    यह वर्तमान static version बिना किसी personal user account या backend database के काम करता है।
+    </p>
+
+    <p>
+    इस version में कोई personal document या private information हमारे server database में store करने की सुविधा नहीं है।
+    </p>
+
+    <p>
+    Third-party services जैसे Google Maps या external official websites की अपनी privacy policies हो सकती हैं।
+    </p>
+
+    `;
+
+    document.getElementById("infoModal")
+    .style.display="flex";
+
+}
+
+
+/* DISCLAIMER */
+
+function openDisclaimer(){
+
+    document.getElementById("modalTitle")
+    .textContent=
+    "Important Disclaimer";
+
+    document.getElementById("modalContent")
+    .innerHTML=`
+
+    <p>
+    Digital Kaam Saathi एक निजी सूचना और सहायता पोर्टल है।
+    यह किसी सरकारी संस्था, मंत्रालय या विभाग से आधिकारिक रूप से संबद्ध नहीं है।
+    </p>
+
+    <p>
+    यहाँ दी गई जानकारी सामान्य जन-जागरूकता और मार्गदर्शन के लिए है।
+    सरकारी योजना या सेवा के लिए आवेदन करने से पहले संबंधित official government website पर जानकारी verify करें।
+    </p>
+
+    <p>
+    किसी भी सरकारी आवेदन के लिए official
+    <strong>.gov.in</strong>
+    website को प्राथमिकता दें।
+    </p>
+
+    `;
+
+    document.getElementById("infoModal")
+    .style.display="flex";
+
+}
+
+
+/* CLOSE MODAL ON BACKGROUND CLICK */
+
+document
+.getElementById("infoModal")
+.addEventListener("click",function(event){
+
+    if(event.target===this){
+
+        closeModal();
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
